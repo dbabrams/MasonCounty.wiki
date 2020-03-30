@@ -6,5 +6,5 @@ The Mahomet Aquifer has undergone extensive data collection and analysis for dec
 # Mason County
 In this class, we are going to focus on one of the most active areas of groundwater activity, Mason County. In a dry year, during the summer, irrigation demands can approach or exceed water demands from the City of Chicago, up to 1 billion gallons per day. Immediately, one might think that the impact on the aquifer would be detriment, yet the reality is that head declines are relatively minor. This is primarily because the aquifer is unconfined and very sandy, allowing for relatively rapid recharging of the aquifer. In addition, the aquifer is connected to the Illinois River, which helps to minimize the fluctuation in heads. 
 
-ne of the more interesting areas of the Mahomet Aquifer is the Imperial Valley Water
+
 
